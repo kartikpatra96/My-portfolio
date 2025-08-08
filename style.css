@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+}
+.page1 {
+  background-color: rgba(7, 7, 7, 0.5);
+  background-image: url(./resources/page1backimg.jpg);
+  background-size: cover;
+  background-blend-mode: multiply;
+  height: 100vh;
+}
+.page1 .navbar {
+  color: white;
+  /* background-color: azure; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.page1 .navbar .right {
+  /* background-color: blue; */
+  display: flex;
+  list-style: none;
+  font-size: 13px;
+}
+.page1 .navbar .right li {
+  margin: 15px 20px;
+}
+.page1 .navbar .logo {
+  font-size: 30px;
+  margin-right: 100px;
+  /* background-color: blue; */
+  display: flex;
+  align-items: center;
+}
+.page1 .navbar .logo i {
+  font-size: 14px;
+  padding: 7px;
+  border: solid 2px yellow;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.page1 .navbar .right hr {
+  height: 13px;
+  margin: auto;
+  /* border: solid red 1px; */
+}
+.page1 .navbar .right li i {
+  margin-right: 10px;
+}
+.page1 .navbar .right li:hover {
+  cursor: pointer;
+  /* background-color: brown; */
+  color: yellow;
+  transition-duration: 0.5s;
+}
+.page1 .mid {
+  color: white;
+  /* background-color: brown; */
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.page1 .mid h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.page1 .mid p {
+  text-align: center;
+  letter-spacing: 2px;
+}
+.page1 .mid .icon i {
+  border: solid white 1px;
+  border-radius: 50%;
+  padding: 5px;
+  margin: 1em;
+}
+.page1 .icon i:hover {
+    transform: scale(1.5);
+    transition-duration: .2s;
+    color: yellow;
+    cursor: pointer;
+    border: 0px;
+    position:relative;
+    top: -10px;
+  }
+.page2 {
+  background-color: rgb(14, 14, 34);
+  height: 97vh;
+  padding-top: 50px;
+}
+.page2 .heading2 {
+  color: gold;
+  text-align: center;
+}
+.page2 .heading2 hr {
+  width: 100px;
+  margin: 0 auto;
+  margin-bottom: 40px;
+  border: solid white 1px;
+}
+.page2 .page2-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+.page2 .page2-bottom .left {
+  background-color: palevioletred;
+  /* height: 500px; */
+  width: 30%;
+  background-image: url("./resources/dpKartik.JPG");
+  background-size: cover;
+  background-position: center;
+}
+.page2 .page2-bottom .right {
+  width: 30%;
+  /* background-color: blueviolet; */
+  color: white;
+  line-height: 1.5;
+}
+.page2 .page2-bottom .right p {
+  letter-spacing: 1px;
+}
+.page2 .page2-bottom .right p:nth-child(2) {
+  color: gold;
+  font-weight: bold;
+  margin: 5px 0;
+  /* background-color: aquamarine; */
+}
+.page2 .page2-bottom .right p:nth-child(4) {
+  /* background-color: bisque; */
+  margin: 10px 0;
+  line-height: 2.5;
+}
+.page2 .page2-bottom .right button {
+  background-color: gold;
+  padding: 8px 20px;
+  border-radius: 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.page3 {
+  background-color: rgb(14, 14, 34);
+}
+.page3 .heading3 {
+  color: gold;
+  text-align: center;
+}
+.page3 .heading3 hr {
+  width: 100px;
+  margin: 0 auto;
+  border: 1px solid white;
+}
+.page3 .boxes {
+  display: flex;
+  justify-content: center;
+  padding: 5% 10%;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.page3 .boxes .box {
+  background-color: rgba(255, 255, 255, 0.034);
+  text-align: center;
+  color: white;
+  width: 30%;
+  padding: 10px;
+  /* height: 150px; */
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.page3 .boxes .box p:nth-child(2) {
+  margin-bottom: 20px;
+}
+.page3 .boxes i {
+  background-color: black;
+  border-radius: 50%;
+  font-size: 30px;
+  padding: 20px;
+  margin: 20px 0;
+}
+.page4 {
+  background-color: rgb(14, 14, 34);
+  padding: 5% 13%;
+  color: white;
+}
+.page4 .heading4 {
+  color: gold;
+  text-align: center;
+}
+.page4 .heading4 hr {
+  border: 1px solid white;
+  width: 100px;
+  margin: auto;
+}
+
+.page4 .big {
+    display: flex;
+    padding: 4% 0;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+  }
+
+  .page4 .big .l{
+    /* background-color: aliceblue; */
+    width: 40%;
+  }
+
+  .page4 .big .skills{
+    /* background-color:aquamarine; */
+    width: 40%;
+  }
+.page4 p:nth-child(1) {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: .5em;
+}
+.page4 p:nth-child(2) {
+  /* font-size: 0.7rem; */
+  font-weight: 200;
+  letter-spacing: 1px;
+}
+
+.page4 .big .skills {
+  font-size: 1.2rem;
+}
+
+.page4 .big .skills .bar{
+    background: linear-gradient(red, white);
+    height: 5px;
+    margin-bottom: 1em;
+}
+
+.page4 .big .skills .bar:nth-child(2){
+    /* background-color: red; */
+    width: 70%;
+}
+.page4 .big .skills .bar:nth-child(4){
+    /* background-color: red; */
+    width: 60%;
+}
+.page4 .big .skills .bar:nth-child(6){
+    /* background-color: red; */
+    width: 90%;
+}
+
+.page4 .big .skills .per{
+    /* background-color: aliceblue; */
+    font-size: 0.5em;
+    color: aquamarine;
+}
